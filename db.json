@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "username": "sugu",
+      "email": "suhail@gmail.com",
+      "password": "suhail123",
+      "fullName": "suhail",
+      "id": "4Bb6--PmK4A"
+    },
+    {
+      "username": "suhail",
+      "email": "muhammedsuhail@gmail.com",
+      "password": "suhail1234",
+      "fullName": "Muhammed suhail",
+      "id": "bkSnx_vdlag"
+    },
+    {
+      "username": "suhail12",
+      "email": "suhail123@gmail.com",
+      "password": "suhail1234",
+      "fullName": "muhammed suhail",
+      "id": "OmOoCQkZhAc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
